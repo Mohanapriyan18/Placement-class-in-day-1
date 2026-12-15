@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main()
+{
+    int chocolates, students;
+
+    printf("Total chocolates: ");
+    scanf("%d", &chocolates);
+
+    printf("Number of students: ");
+    scanf("%d", &students);
+
+    if (students > 0)
+    {
+        printf("Each student gets = %d\n", chocolates / students);
+        printf("Remaining chocolates = %d\n", chocolates % students);
+    }
+    else
+    {
+        printf("Invalid number of students");
+    }
+
+    return 0;
+}
